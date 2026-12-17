@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <defs>
+    <linearGradient id="gTop" gradientUnits="userSpaceOnUse" x1="40.6" y1="37.8" x2="47.2" y2="73.4">
+      <stop offset="0" stop-color="#ff7139"/>
+      <stop offset="1" stop-color="#fb288f"/>
+    </linearGradient>
+    <linearGradient id="gBot" gradientUnits="userSpaceOnUse" x1="40.7" y1="122.5" x2="46.5" y2="157.2">
+      <stop offset="0" stop-color="#ff743a"/>
+      <stop offset="1" stop-color="#fa2a91"/>
+    </linearGradient>
+    <linearGradient id="gDiag" gradientUnits="userSpaceOnUse" x1="138.6" y1="56.5" x2="59.7" y2="122.5">
+      <stop offset="0" stop-color="#3c75e4"/>
+      <stop offset="1" stop-color="#3483e4"/>
+    </linearGradient>
+    <linearGradient id="gGold" gradientUnits="userSpaceOnUse" x1="0" y1="29.6" x2="0" y2="41.4">
+      <stop offset="0" stop-color="#c9a535"/>
+      <stop offset="1" stop-color="#e2ae3c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- diagonal stroke of the Z -->
+  <polygon points="119.3,56.5 138.6,56.5 59.7,122.5 40.9,122.5" fill="url(#gDiag)"/>
+
+  <!-- top bar -->
+  <polygon points="40.6,37.8 143.5,37.8 138.7,42.4 138.7,56.5 59,56.5" fill="url(#gTop)"/>
+
+  <!-- gold flag tip -->
+  <polygon points="135.1,29.7 137.9,29.7 144.6,33 142.5,41.3 136.5,40.4 133.5,38.5" fill="url(#gGold)"/>
+
+  <!-- bottom bar -->
+  <polygon points="40.7,122.5 120,122.5 139.2,141.7 40.7,141.7" fill="url(#gBot)"/>
+
+  <!-- teal square -->
+  <rect x="30.7" y="136" width="7.6" height="7.9" fill="#05a3b9"/>
+
+  <!-- teal plus -->
+  <g fill="#047b8e">
+    <rect x="26.5" y="147.5" width="2" height="8"/>
+    <rect x="23.5" y="150.5" width="8" height="2"/>
+  </g>
+
+  <!-- gold plus -->
+  <g fill="#826b2a">
+    <rect x="147.5" y="19.5" width="2" height="11"/>
+    <rect x="143.5" y="24.5" width="10" height="2"/>
+  </g>
+
+  <!-- dots -->
+  <circle cx="25.5" cy="38.5" r="1.6" fill="#753422"/>
+  <circle cx="25.5" cy="56.5" r="1.6" fill="#5a291e"/>
+  <circle cx="154.5" cy="123.5" r="1.6" fill="#3b1a77"/>
+  <circle cx="154.5" cy="141.5" r="1.6" fill="#2f165e"/>
+</svg>
